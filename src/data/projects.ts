@@ -14,6 +14,19 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    id: 'applyloop',
+    title: 'ApplyLoop',
+    description: 'Built and run independently as an indie developer. An AI job application agent with 500 signups and 10 paid customers.',
+    image: '',
+    tags: ['Indie Developer', '10 paid customers', '500 signups'],
+    demo: 'https://applyloop.pro',
+    stars: 0,
+    date: '',
+    featured: true,
+    category: 'agentic',
+    status: 'live',
+  },
   // ============================================
   // 🤖 AGENTIC AI (New & Coming Soon)
   // ============================================

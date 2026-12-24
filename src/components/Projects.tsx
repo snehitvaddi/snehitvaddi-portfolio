@@ -8,6 +8,7 @@ import { projects, categoryConfig, type Project } from '@/data/projects'
 
 // Curated list of best projects
 const curatedProjectIds = [
+  'applyloop',
   // Agentic AI (Hot & New)
   'ai-influencer-bot',
   // GenAI & LLMs
@@ -46,6 +47,7 @@ type Category = typeof categories[number]
 
 // Recent projects - shipped products and recent work (order is explicit)
 const recentProjectIds = [
+  'applyloop',
   'resume2portfolio',
   'medhalt',
   'ai-influencer-bot',

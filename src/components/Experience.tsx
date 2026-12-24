@@ -65,7 +65,8 @@ export default function Experience() {
                   className="bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-sm border border-gray-100 dark:border-gray-700/50 hover:shadow-lg transition-shadow"
                 >
                   {/* Type badge */}
-                  <div className="flex items-center justify-between mb-4">
+                  <div className="flex items-center justify-between gap-3 mb-4">
+                    {exp.type !== 'professional' && (
                     <span
                       className={`inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-medium ${
                         exp.type === 'full-time'
@@ -80,9 +81,12 @@ export default function Experience() {
                         ? 'Full-time'
                         : exp.type === 'research'
                         ? 'Research'
-                        : 'Internship'}
+                        : exp.type === 'internship'
+                        ? 'Internship'
+                        : 'Contract'}
                     </span>
-                    <span className="flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400">
+                    )}
+                    <span className="ml-auto flex items-center gap-1 text-xs text-gray-500 dark:text-gray-400">
                       <Calendar className="w-3 h-3" />
                       {exp.startDate} - {exp.endDate}
                     </span>
@@ -100,12 +104,12 @@ export default function Experience() {
                         rel="noopener noreferrer"
                         className="text-blue-600 dark:text-blue-400 hover:underline font-medium inline-flex items-center gap-1"
                       >
-                        {exp.company}{exp.type === 'contract' ? ' (Contract)' : ''}
+                        {exp.company}
                         <ExternalLink className="w-3 h-3" />
                       </a>
                     ) : (
                       <span className="text-gray-700 dark:text-gray-300 font-medium">
-                        {exp.company}{exp.type === 'contract' ? ' (Contract)' : ''}
+                        {exp.company}
                       </span>
                     )}
                     <span className="text-gray-400">•</span>

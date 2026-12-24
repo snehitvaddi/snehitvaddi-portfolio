@@ -69,30 +69,30 @@ export default async function OpengraphImage() {
               lineHeight: 1.4,
             }}
           >
-            Oscar Health · Claims analytics · Contract extraction · AI evaluation
+            Oscar Health · Oswell · Analytics · Contract intelligence
           </p>
         </div>
 
         {/* Bottom row: stats */}
         <div style={{ display: 'flex', gap: 48, alignItems: 'center' }}>
           <div style={{ display: 'flex', flexDirection: 'column' }}>
-            <span style={{ fontSize: 44, fontWeight: 800, color: '#ffffff' }}>15,000+</span>
+            <span style={{ fontSize: 44, fontWeight: 800, color: '#ffffff' }}>Oswell</span>
             <span style={{ fontSize: 18, color: '#94a3b8', marginTop: 4 }}>
-              providers served
+              Customer-facing AI
             </span>
           </div>
           <div style={{ width: 1, height: 50, background: '#334155' }} />
           <div style={{ display: 'flex', flexDirection: 'column' }}>
-            <span style={{ fontSize: 44, fontWeight: 800, color: '#ffffff' }}>900+</span>
+            <span style={{ fontSize: 44, fontWeight: 800, color: '#ffffff' }}>Analytics</span>
             <span style={{ fontSize: 18, color: '#94a3b8', marginTop: 4 }}>
-              PRs covered at Oscar
+              From question to answer
             </span>
           </div>
           <div style={{ width: 1, height: 50, background: '#334155' }} />
           <div style={{ display: 'flex', flexDirection: 'column' }}>
-            <span style={{ fontSize: 44, fontWeight: 800, color: '#ffffff' }}>5+ yrs</span>
+            <span style={{ fontSize: 44, fontWeight: 800, color: '#ffffff' }}>Document AI</span>
             <span style={{ fontSize: 18, color: '#94a3b8', marginTop: 4 }}>
-              data, ML, and AI
+              Contracts and clinical records
             </span>
           </div>
         </div>

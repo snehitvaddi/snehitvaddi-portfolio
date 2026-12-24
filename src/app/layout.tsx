@@ -11,7 +11,7 @@ const SITE_URL = 'https://snehitvaddi.com'
 const SITE_NAME = 'Snehit Vaddi'
 const TITLE = 'Snehit Vaddi | Forward Deployed AI Engineer'
 const DESCRIPTION =
-  'Forward Deployed AI Engineer at Oscar Health building code review tools, governed claims analytics, and provider contract extraction. Previously built clinical AI at ModMed for 15,000+ providers. Research in LLM reasoning and hallucination detection.'
+  'Forward Deployed AI Engineer at Oscar Health building Oswell, self-service analytics, and provider contract intelligence. User research, permission-aware tools, evaluation, and production monitoring. Previously built clinical AI at ModMed.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
