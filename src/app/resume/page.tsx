@@ -5,7 +5,7 @@ import Image from 'next/image'
 export const metadata: Metadata = {
   title: 'Resume',
   description:
-    'Resume of Snehit Vaddi, Forward Deployed AI Engineer at Oscar Health. Code review, claims analytics, contract extraction, and production AI systems.',
+    'Resume of Snehit Vaddi, Forward Deployed AI Engineer at Oscar Health. Customer-facing agents, self-service analytics, contract intelligence, and production AI systems.',
   alternates: { canonical: 'https://snehitvaddi.com/resume' },
   openGraph: {
     title: 'Snehit Vaddi | Resume',
