@@ -3,6 +3,9 @@ export interface Project {
   title: string
   description: string
   image: string
+  logo?: string
+  imageAlt?: string
+  traction?: string
   tags: string[]
   github?: string
   demo?: string
@@ -17,9 +20,12 @@ export const projects: Project[] = [
   {
     id: 'applyloop',
     title: 'ApplyLoop',
-    description: 'Built and run independently as an indie developer. An AI job application agent with 500 signups and 10 paid customers.',
-    image: '',
-    tags: ['Indie Developer', '10 paid customers', '500 signups'],
+    description: 'Finds US tech jobs, tailors your resume for each role, and submits applications. Tracks confirmations and employer replies in one place.',
+    image: '/projects/applyloop-dashboard.png',
+    imageAlt: 'ApplyLoop dashboard showing sample job matches, match scores, and application controls',
+    logo: '/applyloop-logo.svg',
+    traction: '500 signups · 10 paid users',
+    tags: ['Indie founder', 'Job search', 'AI agent'],
     demo: 'https://applyloop.pro',
     stars: 0,
     date: '',

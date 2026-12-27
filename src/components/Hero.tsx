@@ -22,7 +22,7 @@ const itemVariants: Variants = {
 
 // Shipped products with taglines and accent colors
 const shippedProducts = [
-  { name: 'ApplyLoop', tagline: 'Indie developer · 10 paid customers · 500 signups', url: 'https://applyloop.pro', emoji: '⚡', accent: 'hover:border-violet-400 hover:bg-violet-50 dark:hover:bg-violet-950/30' },
+  { name: 'ApplyLoop', tagline: 'Find jobs. Tailor resumes. Apply.', url: 'https://applyloop.pro', logo: '/applyloop-logo.svg', accent: 'hover:border-violet-400 hover:bg-violet-50 dark:hover:bg-violet-950/30' },
   { name: 'Resume2Portfolio', tagline: 'Portfolio Builder', url: 'https://www.resume2portfolio.com/', emoji: '🚀', accent: 'hover:border-emerald-400 hover:bg-emerald-50 dark:hover:bg-emerald-950/30' },
   { name: 'ReachPilot', tagline: 'Sales Outreach', url: 'https://github.com/snehitvaddi/ReachPilot', emoji: '📬', accent: 'hover:border-orange-400 hover:bg-orange-50 dark:hover:bg-orange-950/30' },
   { name: 'H1B Wage Compass', tagline: 'Wage Finder', url: 'https://h1b-wage-compass.streamlit.app/', emoji: '💰', accent: 'hover:border-amber-400 hover:bg-amber-50 dark:hover:bg-amber-950/30' },
@@ -108,7 +108,7 @@ export default function Hero() {
 
             {/* Main Headline */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white leading-tight mb-4">
-              AI for healthcare teams
+              I turn customer problems into working AI.
             </h1>
             <p className="text-sm text-gray-500 dark:text-gray-400 mb-6">
               5+ years across data engineering, ML, and AI
@@ -139,10 +139,19 @@ export default function Hero() {
 
           {/* Right Side - Description & CTA */}
           <motion.div variants={itemVariants} className="lg:col-span-1 order-3">
-            <p className="text-gray-600 dark:text-gray-400 text-base lg:text-lg mb-8 leading-relaxed">
-              At Oscar Health, I work with brokers, members, and internal teams to build AI agents for their day-to-day questions.
-              My work spans Oswell, self-service analytics, and provider contract intelligence, from user interviews to permissions, evaluation, and production monitoring. Previously, I built clinical AI at ModMed.
-            </p>
+            <div className="space-y-4 text-base leading-relaxed text-gray-600 dark:text-gray-400 mb-8">
+              <p>
+                Forward deployed at Oscar Health, building AI agents with brokers, members, and internal teams.
+              </p>
+              <p className="font-medium text-gray-900 dark:text-white">
+                Customer conversations shape what I build. Evals decide what ships.
+              </p>
+              <p>
+                Previously, clinical scribes and EHR AI at ModMed. Indie founder of{' '}
+                <a href="https://applyloop.pro" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-gray-900 dark:hover:text-white">ApplyLoop</a>.
+                {' '}Published researcher.
+              </p>
+            </div>
 
             <div className="flex flex-wrap gap-4">
               <motion.a
@@ -193,7 +202,11 @@ export default function Hero() {
                 whileTap={{ scale: 0.97 }}
                 className={`group flex items-center gap-3 px-4 py-2.5 rounded-xl border border-gray-200/60 dark:border-gray-700/60 bg-white/60 dark:bg-gray-800/40 backdrop-blur-sm shadow-sm hover:shadow-md transition-all duration-200 ${product.accent}`}
               >
-                <span className="text-lg">{product.emoji}</span>
+                {'logo' in product ? (
+                  <Image src={product.logo!} alt="" width={32} height={32} className="rounded-lg shrink-0" />
+                ) : (
+                  <span className="text-lg" aria-hidden="true">{product.emoji}</span>
+                )}
                 <div className="flex flex-col">
                   <span className="text-sm font-semibold text-gray-700 dark:text-gray-200 leading-tight">{product.name}</span>
                   <span className="text-[11px] text-gray-400 dark:text-gray-500 leading-tight">{product.tagline}</span>
