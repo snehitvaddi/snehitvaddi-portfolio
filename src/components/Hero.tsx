@@ -108,7 +108,7 @@ export default function Hero() {
 
             {/* Main Headline */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white leading-tight mb-4">
-              I turn customer problems into working AI.
+              Forward Deployed AI Engineer
             </h1>
             <p className="text-sm text-gray-500 dark:text-gray-400 mb-6">
               5+ years across data engineering, ML, and AI
@@ -139,19 +139,14 @@ export default function Hero() {
 
           {/* Right Side - Description & CTA */}
           <motion.div variants={itemVariants} className="lg:col-span-1 order-3">
-            <div className="space-y-4 text-base leading-relaxed text-gray-600 dark:text-gray-400 mb-8">
-              <p>
-                Forward deployed at Oscar Health, building AI agents with brokers, members, and internal teams.
-              </p>
-              <p className="font-medium text-gray-900 dark:text-white">
-                Customer conversations shape what I build. Evals decide what ships.
-              </p>
-              <p>
-                Previously, clinical scribes and EHR AI at ModMed. Indie founder of{' '}
-                <a href="https://applyloop.pro" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-gray-900 dark:hover:text-white">ApplyLoop</a>.
-                {' '}Published researcher.
-              </p>
-            </div>
+            <p className="text-base leading-relaxed text-gray-600 dark:text-gray-400 mb-8">
+              I’m a forward deployed AI engineer at Oscar Health, working with brokers, members, and internal teams to build agents around how they work.
+              I stay involved from customer conversations through building, evals, and production.
+              Previously, I built clinical scribes and AI for EHR workflows at ModMed.
+              I’m also the indie founder of{' '}
+              <a href="https://applyloop.pro" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-gray-900 dark:hover:text-white">ApplyLoop</a>
+              {' '}and research LLM reasoning and hallucinations.
+            </p>
 
             <div className="flex flex-wrap gap-4">
               <motion.a
