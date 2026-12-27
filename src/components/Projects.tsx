@@ -96,16 +96,16 @@ function ProjectCard({ project }: { project: Project }) {
       variants={cardVariants}
       layout
       whileHover={{ y: -5 }}
-      className="group relative backdrop-blur-sm bg-white/80 dark:bg-gray-800/50 rounded-2xl overflow-hidden border border-gray-200/50 dark:border-gray-700/50 shadow-sm hover:shadow-xl transition-all duration-300"
+      className={`group relative backdrop-blur-sm bg-white/80 dark:bg-gray-800/50 rounded-2xl overflow-hidden border border-gray-200/50 dark:border-gray-700/50 shadow-sm hover:shadow-xl transition-all duration-300 ${project.id === 'applyloop' ? 'col-span-2 sm:col-span-1' : ''}`}
     >
       {/* Image area */}
-      <div className={`relative h-28 sm:h-44 overflow-hidden ${!hasRealImage ? `bg-gradient-to-br ${gradient}` : 'bg-gray-100 dark:bg-gray-800'}`}>
+      <div className={`relative ${project.id === 'applyloop' ? 'h-52 sm:h-44' : 'h-28 sm:h-44'} overflow-hidden ${!hasRealImage ? `bg-gradient-to-br ${gradient}` : 'bg-gray-100 dark:bg-gray-800'}`}>
         {hasRealImage ? (
           <Image
             src={project.image}
-            alt={project.title}
+            alt={project.imageAlt || project.title}
             fill
-            className="object-cover"
+            className={project.id === 'applyloop' ? 'object-cover object-top' : 'object-cover'}
             unoptimized
           />
         ) : (
@@ -165,13 +165,18 @@ function ProjectCard({ project }: { project: Project }) {
 
         {/* Title */}
         <h3 className="text-sm sm:text-lg font-semibold text-gray-900 dark:text-white mb-1 sm:mb-2 line-clamp-2 sm:line-clamp-1 leading-snug">
+          {project.logo && <Image src={project.logo} alt="" width={24} height={24} className="inline-block align-middle mr-2 rounded-md" />}
           {project.title}
         </h3>
 
         {/* Description, hidden on mobile for density */}
-        <p className="hidden sm:block text-sm text-gray-600 dark:text-gray-400 mb-4 line-clamp-2">
+        <p className={`${project.id === 'applyloop' ? 'block' : 'hidden sm:block'} text-sm text-gray-600 dark:text-gray-400 mb-4 line-clamp-3`}>
           {project.description}
         </p>
+
+        {project.traction && (
+          <p className="text-xs font-medium text-emerald-800 dark:text-emerald-300 mb-3">{project.traction}</p>
+        )}
 
         {/* Tags */}
         <div className="flex flex-wrap gap-1 sm:gap-1.5 mt-2 sm:mt-0">
